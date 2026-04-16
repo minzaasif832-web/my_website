@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Elegant Echoes - Products</title>
+
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+  background: wheat
+}
+
+h1 {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Buttons */
+.filter-btns {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filter-btns button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  background: #d17813;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.filter-btns button:hover {
+  background: #444;
+}
+
+/* Products */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  width: 200px;
+  margin: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+.products img{
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Elegant Echoes Collection</h1>
+
+<div class="filter-btns">
+  <button onclick="filter('all')">All</button>
+  <button onclick="filter('casual')">Casual</button>
+  <button onclick="filter('party')">Party</button>
+  <button onclick="filter('festive')">Festive</button>
+</div>
+
+<div class="products">
+
+  <div class="card casual">
+    <img src="pgn.j1.jpg">
+    <h3>Casual Dress</h3>
+    <p>PKR 3000</p>
+  
+  </div>
+  <div class="card casual">
+    <img src="pgn.jclass.jpg">
+    <h3> Casual Dress</h3>
+    <p>pkr3000</p>
+  </div>
+
+   <div class="card casual">
+    <img src="pgn.j2.jpg">
+    <h3> Casual Dress</h3>
+    <p>pkr3000</p>
+  </div>
+   <div class="card casual">
+    <img src="pgn.j4.jpg">
+    <h3> Casual Dress</h3>
+    <p>pkr3000</p>
+  </div>
+   <div class="card casual">
+    <img src="pgn.j5.jpg">
+    <h3> Casual Dress</h3>
+    <p>pkr3000</p>
+  </div>
+ 
+
+ <div class="card casual">
+    <img src="pgn.j0.jpg">
+    <h3> Casual Dress</h3>
+    <p>pkr3000</p>
+  </div>
+
+   <div class="card casual">
+    <img src="pgn.j01.jpg">
+    <h3> Casual Dress</h3>
+    <p>pkr3000</p>
+  </div>
+
+   <div class="card casual">
+    <img src="pgn.j02.jpg">
+    <h3> Casual Dress</h3>
+    <p>pkr3000</p>
+  </div>
+  
+   <div class="card casual">
+    <img src="pgn.jcs.jpg">
+    <h3> Casual Dress</h3>
+    <p>pkr3000</p>
+  </div>
+
+  
+   <div class="card casual">
+    <img src="pgn.jcs2.jpg">
+    <h3> Casual Dress</h3>
+    <p>pkr3000</p>
+  </div>
+
+  <div class="card party">
+    <img src="pgn.jeid1.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div> 
+
+    <div class="card party">
+    <img src="pgn.jeid2.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div>
+
+    <div class="card party">
+    <img src="pgn.jeid3.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div>
+
+    <div class="card party">
+    <img src="pgn.jeid4.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div>
+
+    <div class="card party">
+    <img src="pgn.jeid5.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div>
+
+    <div class="card party">
+    <img src="pgn.jeid6.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div>
+
+      <div class="card party">
+    <img src="pgn.j55.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div>
+
+      <div class="card party">
+    <img src="pgn.j56.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div>
+
+      <div class="card party">
+    <img src="pgn.j57.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div>
+
+      <div class="card party">
+    <img src="pgn.58.jpg">
+    <h3>Party Dress</h3>
+    <p>PKR 6000</p>
+  </div>
+   
+    <div class="card festive">
+      <img src="pgn.js1.jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+
+        <div class="card festive">
+      <img src="pgn.js2.jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+
+        <div class="card festive">
+      <img src="pgn.js3.jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+
+        <div class="card festive">
+      <img src="pgn.js4.jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+
+  <div class="card festive">
+      <img src="pgn.js5 (2).jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+  <div class="card festive">
+      <img src="pgn.js6.jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+  <div class="card festive">
+      <img src="pgn.js7.jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+  <div class="card festive">
+      <img src="pgn.js8.jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+      <div class="card festive">
+      <img src="pgn.js9.jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+
+        <div class="card festive">
+      <img src="pgn.jblack.jpg">
+      <h3>Festive Dress</h3>
+      <p> PKR 10,000</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+function filter(category) {
+  let items = document.getElementsByClassName('card');
+
+  for (let i = 0; i < items.length; i++) {
+    if (category === 'all') {
+      items[i].style.display = "block";
+    } else {
+      if (items[i].classList.contains(category)) {
+        items[i].style.display = "block";
+      } else {
+        items[i].style.display = "none";
+      }
+    }
+  }
+}
+</script>
+
+</body>
+</html>

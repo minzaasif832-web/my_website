@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> dress website</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+body{
+  background: linear-gradient(wheat);
+  background-size:600% 600%;
+  animation:bgMove 12s ease infinite;
+  color:#4e2020;
+}
+
+@keyframes bgMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+header{
+  background-color: #4e2020;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  backdrop-filter:blur(10px);
+  position:sticky;
+  top:0;
+}
+
+header h1{color:#fff}
+nav a{color:#fff;
+  margin:0 15px;
+  text-decoration:none;
+  cursor:pointer
+}
+
+.navbar {
+        background-color: #4e2020;
+}
+
+nav a:hover{
+  color:#f5c542
+}
+
+section{
+  padding:60px 50px;
+  display:none
+}
+.active{
+  display:block
+}
+
+.hero{
+  text-align:center;
+  height:80vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center
+}
+.hero h2{
+  font-size:45px
+}
+.hero p{
+  color: #000
+}
+
+button{
+  width: fit-content;
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 14px;
+  display: block;
+  margin: 0 auto;
+  background-color: #e4b840;
+
+}
+
+.btn:hover{
+  box-shadow:0 0 15px #e6b940
+}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  transition:.4s;
+}
+.card:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 20px rgba(245,197,66,0.4)
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:10px
+}
+
+.about-box, .contact-box{
+  max-width:800px;
+  margin:auto;
+  background:rgba(255,255,255,0.05);
+  padding:30px;
+  border-radius:15px;
+  backdrop-filter:blur(10px);
+  box-shadow:0 0 20px rgba(255,255,255,0.1);
+}
+
+.about-box h3{
+  color:#f5c542;
+  margin-top:15px;
+}
+
+input,textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  background:#111;
+  border:none;
+  color:#fff;
+  border-radius:8px;
+}
+
+button{
+  padding:12px;
+  background:#caa94d;
+  border:none;
+  color:#000;
+  cursor:pointer;
+  border-radius:8px;
+}
+
+button:hover{
+  box-shadow:0 0 15px #f5c542
+}
+
+
+
+.footer {
+  background-color:#4e2020;
+  color: white;
+  padding: 25px;
+  margin-top: 40px;
+}
+ /* 3 columns */
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.left, .center, .right {
+  flex: 1;
+}
+
+/* bottom text  */
+.copy {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 12px;
+  color: gray;
+}
+
+
+
+body {
+  background-image: url(pgn.j.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>ELEGANT ECHOES</h1>
+<nav>
+<a onclick="showPage('home')">Home</a>
+<a href="product.html">Products</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section id="home" class="active">
+<div class="hero">
+<h2> ELEGENT ECHOES</h2>
+<p> Wear the Grace,Feel the Elegance </p>
+<button onclick="window.location.href='product.html'">
+  Shop Now
+</button>
+</div> 
+</section>
+
+<footer class="footer">
+
+  <div class="footer-row">
+
+    <div class="left">
+      <p>Phone: +92 300 16747399</p>
+    </div>
+
+    <div class="center">
+      <h3>My Clothing Brand</h3>
+      <p>Elegant traditional & modern wear</p>
+    </div>
+
+    <div class="right">
+      <p>Email: elegantecheos@gmail.com</p>
+    </div>
+
+  </div>
+
+  <p class="copy">© 2026 All Rights Reserved</p>
+
+</footer>
+
+<script>
+function showPage(page){
+  document.querySelectorAll('section').forEach(sec=>sec.classList.remove('active'));
+  document.getElementById(page).classList.add('active');
+}
+</script>
+</body>
+</html> 
+jpg
